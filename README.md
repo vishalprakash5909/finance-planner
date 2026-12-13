@@ -37,3 +37,6 @@ Open the folder in Claude Code. [CLAUDE.md](CLAUDE.md) tells it how the app is b
 Detailed guide PDF(s) are in [`docs/`](docs/).
 
 
+
+## Vini chat bubble
+The page loads the shared Vini widget with one line (`<script src="/__vini/vini.js" defer></script>`). It shows a round chat button (bottom-left) for signed-in people and answers with a local model; the widget, the `/__vini/*` endpoints and the access rules live in the home dashboard (apps/8300-dashboard/src/vini). Nothing to configure in this app.

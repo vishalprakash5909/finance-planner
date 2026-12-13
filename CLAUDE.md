@@ -27,3 +27,6 @@ No SQL database. Plan state is one `state.json` under `DATA_DIR` with automatic 
 5. When you change behaviour, update this file, `README.md`, `docs/SETUP.md` and `.env.example` in the same change.
 6. Run a secret scan (for example `gitleaks git --staged`) before every commit.
 
+
+## Vini bubble
+Every page keeps the one-line `<script src="/__vini/vini.js" defer></script>` (served by the dashboard, port 8300, path-routed in infra/tunnel/routes.txt for direct hosts). Do not remove it or add CSP that blocks it (`script-src 'self'`, `connect-src 'self'` are enough). Scope and guide text for this app: monitoring/app-chat/vini/apps.json + guides/. Update the guide when features change.
